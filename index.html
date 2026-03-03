@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Monolith | Security Index</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="connectionCanvas"></canvas>
+
+    <div class="container">
+        <header>
+            <div class="top-bar">
+                <div class="brand">
+                    <span class="logo-icon">■</span>
+                    <h1>THE MONOLITH</h1>
+                </div>
+                <button id="theme-btn" aria-label="Switch Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+            <p class="subtitle">Curated Intelligence & Privacy Infrastructure.</p>
+        </header>
+
+        <nav class="filter-bar">
+            <ul>
+                <li><button class="filter-btn active" data-filter="all">ALL_DATA</button></li>
+                <li><button class="filter-btn" data-filter="privacy">PRIVACY</button></li>
+                <li><button class="filter-btn" data-filter="security">SECURITY</button></li>
+                <li><button class="filter-btn" data-filter="news">INTEL</button></li>
+                <li><button class="filter-btn" data-filter="os">OPSEC</button></li>
+            </ul>
+        </nav>
+
+        <main id="tool-grid"></main>
+
+        <footer>
+            <div class="status-line">
+                <span class="blink">●</span> SYSTEM_ACTIVE
+            </div>
+            <p>NO TRACKING. NO LOGS. PURE INFORMATION.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
